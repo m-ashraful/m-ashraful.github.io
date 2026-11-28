@@ -1685,7 +1685,7 @@
    "en": "Whether it's operations, education, partnerships or a system your team needs, I'd be glad to hear from you.",
    "bn": "অপারেশনস, শিক্ষা, পার্টনারশিপ বা আপনার টিমের জন্য কোনো সিস্টেম, যেকোনো বিষয়ে কথা বলতে পারলে খুশি হবো।"
   },
-  "email": "aashrafulbd007@gmail.com",
+  "email": "m@ashrafis.co",
   "phone": "+880 1303-292400",
   "whatsapp": true,
   "linkedin": "https://www.linkedin.com/in/md-ashraful-islam-066996412/",
@@ -1725,5 +1725,9 @@
   "calendar": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M16 2v4M8 2v4M3 10h18\"/></svg>",
   "lightbulb": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 18h6M10 22h4\"/><path d=\"M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z\"/></svg>",
   "handshake": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M11 17l2 2a1.4 1.4 0 0 0 2-2\"/><path d=\"M14 14l2.5 2.5a1.4 1.4 0 0 0 2-2L15 11\"/><path d=\"M2 12l5-5 4 1 3-2 8 6-3 3\"/><path d=\"M2 12l4 4 3 3a1.4 1.4 0 0 0 2-2\"/></svg>"
+ },
+ "pub": {
+  "at": 1795887335771,
+  "by": "coo.tpl.tee@gmail.com"
  }
 }
