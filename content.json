@@ -14,8 +14,8 @@
    "bn": "অপারেশনস ও এডটেক পেশাজীবী · বিজনেস সিস্টেম নির্মাতা"
   },
   "sum": {
-   "en": "COO at Technique Easy Education, Head of Sales & Marketing at Technique Publication and Operations Manager at EntryLab. I lead teams, sharpen processes, and build the data-driven tools my teams run on every day, from task planners to inventory, invoicing, payroll, partnership and recruitment systems, built hands-on with AI (Claude Code).",
-   "bn": "টেকনিক ইজি এডুকেশনের চিফ অপারেটিং অফিসার, টেকনিক পাবলিকেশনের সেলস ও মার্কেটিং প্রধান এবং EntryLab-এর অপারেশনস ম্যানেজার। আমি টিম পরিচালনা করি, কাজের প্রক্রিয়া আরও কার্যকর করি, আর টিমের প্রতিদিনের কাজের জন্য ডেটা-নির্ভর সিস্টেম বানাই: টাস্ক প্ল্যানার থেকে শুরু করে ইনভেন্টরি, ইনভয়েস, বেতন, পার্টনারশিপ আর শিক্ষক নিয়োগ পর্যন্ত, AI (Claude Code)-এর সাহায্যে।"
+   "en": "COO at Technique Easy Education, Head of Sales & Marketing at Technique Publication and Operations Manager at EntryLab. I lead teams, sharpen processes, and build the data-driven tools my teams run on every day, from task planners to inventory, invoicing, payroll, partnership, recruitment and exam-result systems, built hands-on with AI (Claude Code).",
+   "bn": "টেকনিক ইজি এডুকেশনের চিফ অপারেটিং অফিসার, টেকনিক পাবলিকেশনের সেলস ও মার্কেটিং প্রধান এবং EntryLab-এর অপারেশনস ম্যানেজার। আমি টিম পরিচালনা করি, কাজের প্রক্রিয়া আরও কার্যকর করি, আর টিমের প্রতিদিনের কাজের জন্য ডেটা-নির্ভর সিস্টেম বানাই: টাস্ক প্ল্যানার থেকে শুরু করে ইনভেন্টরি, ইনভয়েস, বেতন, পার্টনারশিপ, শিক্ষক নিয়োগ আর পরীক্ষার ফলাফল পর্যন্ত, AI (Claude Code)-এর সাহায্যে।"
   },
   "ctaWork": {
    "en": "See my work",
@@ -41,7 +41,7 @@
    },
    {
     "icon": "i2",
-    "n": "10",
+    "n": "11",
     "label": {
      "en": "systems built",
      "bn": "সিস্টেম তৈরি"
@@ -87,7 +87,7 @@
    },
    {
     "icon": "i7",
-    "n": 10,
+    "n": 11,
     "plus": false,
     "label": {
      "en": "Business systems built",
@@ -264,8 +264,8 @@
       "bn": "AI দিয়ে সিস্টেম তৈরি"
      },
      "d": {
-      "en": "Built 10 business systems for my teams with Claude Code, from inventory, invoicing and payroll to creator partnerships, teacher recruitment and a one-page work hub.",
-      "bn": "Claude Code-এর সাহায্যে টিমের জন্য ১০টি বিজনেস সিস্টেম তৈরি: ইনভেন্টরি, ইনভয়েস ও বেতন থেকে ক্রিয়েটর পার্টনারশিপ, শিক্ষক নিয়োগ আর এক পাতার ওয়ার্ক হাব পর্যন্ত।"
+      "en": "Built 11 business systems for my teams with Claude Code, from inventory, invoicing and payroll to creator partnerships, teacher recruitment, exam results and a one-page work hub.",
+      "bn": "Claude Code-এর সাহায্যে টিমের জন্য ১১টি বিজনেস সিস্টেম তৈরি: ইনভেন্টরি, ইনভয়েস ও বেতন থেকে ক্রিয়েটর পার্টনারশিপ, শিক্ষক নিয়োগ, পরীক্ষার ফলাফল আর এক পাতার ওয়ার্ক হাব পর্যন্ত।"
      }
     }
    ]
@@ -365,6 +365,10 @@
      {
       "en": "Workflow Automation",
       "bn": "ওয়ার্কফ্লো অটোমেশন"
+     },
+     {
+      "en": "AI Video & Images",
+      "bn": "AI দিয়ে ভিডিও ও ছবি"
      }
     ]
    },
@@ -475,8 +479,8 @@
      "bn": "মিরপুর, ঢাকা · অন-সাইট"
     },
     "tag": {
-     "en": "Full-time · 7 yrs 8 mos",
-     "bn": "ফুল-টাইম · ৭ বছর ৮ মাস"
+     "en": "Full-time · 7 yrs 10 mos",
+     "bn": "ফুল-টাইম · ৭ বছর ১০ মাস"
     },
     "roles": [
      {
@@ -551,8 +555,8 @@
      "bn": "টেকনিক ইজি এডুকেশনের সহযোগী প্রতিষ্ঠান"
     },
     "tag": {
-     "en": "1 yr 4 mos",
-     "bn": "১ বছর ৪ মাস"
+     "en": "1 yr 6 mos",
+     "bn": "১ বছর ৬ মাস"
     },
     "roles": [
      {
@@ -593,6 +597,14 @@
        {
         "en": "Review the online bookshop (tpl.com.bd) regularly and design its banners, combo and offer images.",
         "bn": "অনলাইন বইয়ের দোকান (tpl.com.bd) নিয়মিত পর্যালোচনা, আর এর ব্যানার, কম্বো ও অফারের ছবির নকশা।"
+       },
+       {
+        "en": "Built the result system for a free 13-exam MCQ contest for SSC students: merit list, prizes and a published result sheet for each exam.",
+        "bn": "এসএসসি শিক্ষার্থীদের ১৩ পরীক্ষার ফ্রি MCQ প্রতিযোগিতার ফলাফল-সিস্টেম তৈরি: প্রতিটি পরীক্ষার মেধাতালিকা, পুরস্কার আর প্রকাশযোগ্য ফলাফল-শিট।"
+       },
+       {
+        "en": "Direct short promotional reels for our books, made with AI video tools, from story to final cut.",
+        "bn": "AI ভিডিও টুল দিয়ে বইয়ের প্রচারের ছোট রিল নির্মাণ: গল্প ভাবা থেকে চূড়ান্ত সম্পাদনা পর্যন্ত।"
        }
       ]
      }
@@ -610,8 +622,8 @@
      "bn": "রিমোট"
     },
     "tag": {
-     "en": "Full-time · 5 yrs 7 mos",
-     "bn": "ফুল-টাইম · ৫ বছর ৭ মাস"
+     "en": "Full-time · 5 yrs 9 mos",
+     "bn": "ফুল-টাইম · ৫ বছর ৯ মাস"
     },
     "roles": [
      {
@@ -752,8 +764,8 @@
    "bn": "আমার ডিজাইন ও তৈরি করা সিস্টেম"
   },
   "lead": {
-   "en": "Real tools used every day to run tasks, sales, stock, invoices, payroll, creator partnerships and teacher recruitment. Each one turns a Google Sheet into a fast, installable web app with secure login, live dashboards and one-tap reports.",
-   "bn": "প্রতিদিনের কাজ, বিক্রি, স্টক, ইনভয়েস, বেতন, ক্রিয়েটর পার্টনারশিপ আর শিক্ষক নিয়োগ চালানোর জন্য বাস্তবে ব্যবহৃত টুল। প্রতিটি সিস্টেম একটি Google Sheet-কে দ্রুত, ইনস্টলযোগ্য ওয়েব অ্যাপে রূপ দেয়, যাতে আছে নিরাপদ লগইন, লাইভ ড্যাশবোর্ড আর এক ট্যাপে রিপোর্ট।"
+   "en": "Real tools used every day to run tasks, sales, stock, invoices, payroll, creator partnerships, teacher recruitment and exam results. Each one turns a Google Sheet into a fast, installable web app with secure login, live dashboards and one-tap reports.",
+   "bn": "প্রতিদিনের কাজ, বিক্রি, স্টক, ইনভয়েস, বেতন, ক্রিয়েটর পার্টনারশিপ, শিক্ষক নিয়োগ আর পরীক্ষার ফলাফল চালানোর জন্য বাস্তবে ব্যবহৃত টুল। প্রতিটি সিস্টেম একটি Google Sheet-কে দ্রুত, ইনস্টলযোগ্য ওয়েব অ্যাপে রূপ দেয়, যাতে আছে নিরাপদ লগইন, লাইভ ড্যাশবোর্ড আর এক ট্যাপে রিপোর্ট।"
   },
   "note": {
    "en": "Screenshots show demo data. Tap any screen to enlarge.",
@@ -786,6 +798,10 @@
      {
       "en": "Daily, weekly and monthly PDF reports, plus an automatic end-of-day summary.",
       "bn": "দৈনিক, সাপ্তাহিক ও মাসিক PDF রিপোর্ট এবং দিনশেষে স্বয়ংক্রিয় সারসংক্ষেপ।"
+     },
+     {
+      "en": "A decision report for the boss: items that need approval go out as a printable sheet or a WhatsApp message, and the answers are recorded in the app.",
+      "bn": "বসের জন্য সিদ্ধান্তের প্রতিবেদন: যেসব বিষয়ে অনুমোদন দরকার, সেগুলো ছাপার কাগজ বা WhatsApp বার্তা হয়ে যায়, আর উত্তর অ্যাপেই লেখা থাকে।"
      },
      {
       "en": "Syncs with Google Tasks and Calendar; instant start even on slow internet.",
@@ -972,8 +988,8 @@
       "bn": "প্রিন্টযোগ্য দৈনিক বিক্রয় খাতা ও নিজের মতো সাজানো যায় এমন বিক্রয় বিবরণী।"
      },
      {
-      "en": "Roles for Admin, Member and Viewer, with an activity log.",
-      "bn": "অ্যাডমিন, মেম্বার ও ভিউয়ার রোল এবং প্রতিটি কাজের লগ।"
+      "en": "Roles for Admin, Member and Viewer, 17 permissions that can be switched on or off for each user, and an activity log.",
+      "bn": "অ্যাডমিন, মেম্বার ও ভিউয়ার রোল, প্রত্যেকের জন্য আলাদা করে চালু-বন্ধ করার ১৭টি অনুমতি আর প্রতিটি কাজের লগ।"
      }
     ],
     "chips": [
@@ -1026,6 +1042,10 @@
      {
       "en": "Dashboard of sales trend, collections, dues and retailers that need attention.",
       "bn": "বিক্রির ধারা, আদায়, বাকি ও যেসব রিটেইলারের দিকে নজর দরকার, সবকিছুর ড্যাশবোর্ড।"
+     },
+     {
+      "en": "Campaign costs paid to retailers tracked separately, and all PDFs saved to the computer in one go, in a folder for each retailer.",
+      "bn": "রিটেইলারদের দেওয়া ক্যাম্পেইনের খরচের আলাদা হিসাব, আর সব PDF একবারে কম্পিউটারে, প্রতিটি রিটেইলারের নামের ফোল্ডারে।"
      },
      {
       "en": "Separate staff app with a PIN: staff can create invoices but never see money data.",
@@ -1208,12 +1228,12 @@
       "bn": "অনলাইন আবেদন নিজে থেকেই যাচাই; যাচাই-অঙ্কসহ রোল নম্বর, আর প্রবেশপত্র ইমেইল ও SMS-এ।"
      },
      {
-      "en": "Seat plan by room and subject, and QR scan at the gate for exam attendance.",
-      "bn": "কক্ষ ও বিষয় ধরে আসন বিন্যাস, আর গেটে QR স্ক্যান করে পরীক্ষার উপস্থিতি।"
+      "en": "Written exam in shifts with a seat plan in roll order, door notices and duty lists; QR scan for attendance keeps working when the internet drops.",
+      "bn": "শিফটে লিখিত পরীক্ষা, রোলের ক্রমে আসন বিন্যাস, দরজার নোটিশ ও ডিউটির তালিকা; ইন্টারনেট চলে গেলেও QR স্ক্যানে উপস্থিতি নেওয়া যায়।"
      },
      {
-      "en": "Marks entry, results with a waiting list, training attendance and a panel page where each judge scores the demo class.",
-      "bn": "নম্বর তোলা, অপেক্ষমাণ তালিকাসহ ফলাফল, প্রশিক্ষণের হাজিরা আর প্যানেলের পাতা যেখানে প্রত্যেক বিচারক ডেমো ক্লাসের নম্বর দেন।"
+      "en": "Marks entry, results with a waiting list, a result sheet ready for Facebook, training attendance and a panel page where each judge scores the demo class.",
+      "bn": "নম্বর তোলা, অপেক্ষমাণ তালিকাসহ ফলাফল, ফেসবুকে দেওয়ার মতো ফলাফল-শিট, প্রশিক্ষণের হাজিরা আর প্যানেলের পাতা যেখানে প্রত্যেক বিচারক ডেমো ক্লাসের নম্বর দেন।"
      },
      {
       "en": "Each candidate has one \"My Application\" page with live status, notices and push notifications.",
@@ -1261,6 +1281,70 @@
     }
    },
    {
+    "name": "MCQ Exam Results",
+    "cat": {
+     "en": "Exam results",
+     "bn": "পরীক্ষার ফলাফল"
+    },
+    "desc": {
+     "en": "Turns the answers of a free online MCQ contest into a merit list, prizes and a ready-to-publish result sheet.",
+     "bn": "ফ্রি অনলাইন MCQ প্রতিযোগিতার উত্তর থেকে মেধাতালিকা, পুরস্কার আর প্রকাশের জন্য তৈরি ফলাফল-শিট।"
+    },
+    "feats": [
+     {
+      "en": "Reads the Google Form answer sheet or a CSV file and sets aside repeat, test and junk submissions, with the reason shown.",
+      "bn": "Google Form-এর উত্তরের শিট বা CSV ফাইল পড়ে একাধিকবার জমা, পরীক্ষামূলক ও আজেবাজে জমা কারণসহ আলাদা করে।"
+     },
+     {
+      "en": "Ranks by score and then time; only on-time answers can win, late ones are listed separately as practice.",
+      "bn": "নম্বর, তারপর সময় ধরে মেধাক্রম; পুরস্কার শুধু সময়মতো জমায়, দেরির জমা অনুশীলন হিসেবে আলাদা তালিকায়।"
+     },
+     {
+      "en": "Branded result sheet as a print, PDF link or images, with the Facebook post written automatically.",
+      "bn": "নিজস্ব নকশার ফলাফল-শিট ছাপা, PDF লিংক বা ছবি আকারে; ফেসবুক পোস্টের লেখাও নিজে তৈরি হয়।"
+     },
+     {
+      "en": "Winners page to collect bKash/Nagad numbers and track each prize payment.",
+      "bn": "বিজয়ীদের পাতা: বিকাশ/নগদ নম্বর নেওয়া আর প্রতিটি পুরস্কারের টাকা পাঠানোর হিসাব।"
+     },
+     {
+      "en": "A participant list across all exams, and a contact log so nobody is messaged again within a week.",
+      "bn": "সব পরীক্ষার পরীক্ষার্থীদের এক তালিকা, আর যোগাযোগের খাতা, যাতে এক সপ্তাহের মধ্যে কাউকে আবার মেসেজ না যায়।"
+     }
+    ],
+    "chips": [
+     {
+      "en": "Apps Script",
+      "bn": ""
+     },
+     {
+      "en": "Google Forms",
+      "bn": ""
+     },
+     {
+      "en": "PDF · Images",
+      "bn": ""
+     },
+     {
+      "en": "GitHub Pages",
+      "bn": ""
+     }
+    ],
+    "icon": "assets/ic-mcq.webp",
+    "desk": {
+     "src": "assets/mcq-desk.webp",
+     "alt": "MCQ Exam Results exam page",
+     "w": 1600,
+     "h": 1000
+    },
+    "phone": {
+     "src": "assets/mcq-phone.webp",
+     "alt": "MCQ Exam Results on phone",
+     "w": 480,
+     "h": 1039
+    }
+   },
+   {
     "name": "Work Hub",
     "cat": {
      "en": "Dashboard",
@@ -1272,8 +1356,8 @@
     },
     "feats": [
      {
-      "en": "Live cards from 7 apps (tasks, entry work, team submissions, invoices, stock, partnerships and recruitment), filled in parallel as each app answers.",
-      "bn": "৭টি অ্যাপের লাইভ কার্ড (কাজ, এন্ট্রি, টিমের জমা, ইনভয়েস, স্টক, পার্টনারশিপ আর নিয়োগ), প্রতিটি অ্যাপ সাড়া দেওয়ামাত্র একসাথে ভরে ওঠে।"
+      "en": "Live cards from 8 apps (tasks, entry work, team submissions, invoices, stock, partnerships, recruitment and exam results), filled in parallel as each app answers.",
+      "bn": "৮টি অ্যাপের লাইভ কার্ড (কাজ, এন্ট্রি, টিমের জমা, ইনভয়েস, স্টক, পার্টনারশিপ, নিয়োগ আর পরীক্ষার ফলাফল), প্রতিটি অ্যাপ সাড়া দেওয়ামাত্র একসাথে ভরে ওঠে।"
      },
      {
       "en": "One notification bell for all apps, plus its own login alerts.",
